@@ -1,7 +1,7 @@
 import os
 import pathlib
 
-LINE = "Out of office: the human returns Monday; until then I accept payment in salmon and silence."
+LINE = "Out of office: I am asleep on your keyboard until Thursday; for urgent matters, shake the treat bag twice."
 
 
 def main() -> None:
